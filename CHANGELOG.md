@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.31.9-1
+
+* Run two worker processes instead of one per node CPU. `auto` ignores the
+  container's CPU limit, so on large nodes a sidecar with a small limit
+  started many workers that exhausted its CPU quota together.
+
 ## 1.31.9
 
 * Update base image to `zappi/nginx:1.31.9`.
